@@ -9,6 +9,7 @@ import Link from 'next/link';
 import 'highlight.js/styles/atom-one-dark.css';
 
 import Navbar from '../../../components/Navbar';
+import { BackgroundPlaybackButton } from '../../../components/BackgroundPlayback';
 import PageTransition from '../../../components/PageTransition';
 import { siteConfig } from '../../../siteConfig';
 import ClientSocials from '../../../components/ClientSocials';
@@ -126,7 +127,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
       <PageTransition>
         <main className="w-[95%] md:w-[90%] max-w-6xl mx-auto mt-24 md:mt-28 flex flex-col lg:flex-row gap-6 md:gap-8 relative z-10">
 
-          <article className="flex-1 bg-white/60 dark:bg-slate-800/50 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/40 dark:border-white/10 overflow-hidden transition-colors duration-700">
+          <article className="min-w-0 flex-1 bg-white/60 dark:bg-slate-800/50 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/40 dark:border-white/10 overflow-hidden transition-colors duration-700">
             <div className="w-full aspect-video bg-slate-200 dark:bg-slate-700 relative group">
               <img src={postData.cover} alt="封面" className="w-full h-full object-cover opacity-90 transition-transform duration-1000 group-hover:scale-105" />
             </div>
@@ -147,6 +148,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                     写作时间：{postData.date}
                   </div>
 
+                  <BackgroundPlaybackButton />
+
                   {postData.tags.map((tag: string) => (
                     <div key={tag} className="flex items-center gap-1 text-pink-600 dark:text-pink-400 font-bold bg-white/30 dark:bg-slate-900/50 px-2.5 md:px-3 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors duration-700 shadow-sm border border-white/20 dark:border-white/5">
                       <span className="text-[10px] md:text-xs opacity-70">#</span> {tag}
@@ -157,6 +160,10 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
 
               <div className="relative">
                 <style>{`
+                  .prose { overflow-wrap: anywhere; }
+                  .prose .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 0.4rem; }
+                  .prose table { display: block; max-width: 100%; overflow-x: auto; }
+                  .prose th, .prose td { min-width: 6rem; padding: 0.6rem; vertical-align: top; }
                   .prose h1 { font-size: 1.8rem !important; font-weight: 900 !important; margin-bottom: 1.2rem !important; margin-top: 2rem !important; line-height: 1.3 !important; color: inherit !important; }
                   .prose h2 { font-size: 1.5rem !important; font-weight: 800 !important; margin-bottom: 1rem !important; margin-top: 1.5rem !important; color: inherit !important; }
                   .prose h3 { font-size: 1.2rem !important; font-weight: 700 !important; margin-bottom: 0.8rem !important; color: inherit !important; }

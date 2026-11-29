@@ -38,8 +38,18 @@
     "name": "数据集与基准论文",
     "contribution": "提供新的数据资源，或建立一套可复用的评测任务、标注规范和指标",
     "evidence": "数据或评测填补了什么缺口，标注是否可靠，基准能否揭示旧评测看不到的问题",
-    "note": "此分类暂未收录论文，后续阅读时补充。",
-    "papers": []
+    "note": "按主要贡献归类；PriMobiBench 提供移动 GUI 智能体视觉隐私泄露与画像风险的评测基准，以及 MobiLeak 数据集，同时包含系统实证与缓解策略评估。版本信息沿用所提供译文。",
+    "papers": [
+      {
+        "id": "primobibench",
+        "title": "PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents",
+        "url": "https://arxiv.org/abs/2609.13873",
+        "year": "2026",
+        "venue": "arXiv:2609.13873v1 · 预印本",
+        "scope": "移动 GUI 智能体 · 视觉隐私泄露 · 用户画像 · MobiLeak 数据集",
+        "supplemental": true
+      }
+    ]
   },
   {
     "id": "theory",

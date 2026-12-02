@@ -383,6 +383,15 @@
         "venue": "arXiv",
         "scope": "",
         "supplemental": true
+      },
+      {
+        "id": "3161b9bc6c96",
+        "title": "MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation",
+        "url": "https://shihao1895.github.io/MemoryVLA",
+        "year": 2026,
+        "venue": "ICLR 2026",
+        "scope": "感知—认知记忆 · 长时程机器人操作 · 时间上下文",
+        "supplemental": false
       }
     ]
   },
